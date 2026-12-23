@@ -25,7 +25,7 @@
       "repo": "kikihki/module-guazi",
       "tag": "v1.3.0",
       "sha256": {
-        "manifest.json": "3a20bb2f42c1dc28f6433218fe6fdc04c577f009f77cb3d1cecc2336259dfa36",
+        "manifest.json": "610521ed9b0f7860779fda64e352ee095413c1716e001f7ccaaf1255c825ef7a",
         "main.js": "79d76e993fc1c816ae748b1ac01d7a414c037ba8678b97610f2494d518ad4a54"
       }
     },
@@ -39,7 +39,7 @@
       "repo": "kikihki/module-vidhub",
       "tag": "v1.0.5",
       "sha256": {
-        "manifest.json": "947e0775bd11d7bd9d99df63b7ec3dd7a9bf24426d92b9c29e6b8d2cf3b1d592",
+        "manifest.json": "09ae0190ab297edf6165192d9bf6398a2e8276fa2d5f1ba2e682c4b5c47710b7",
         "main.js": "ce7ba7c063533a9d467e2e752e998f1d188e4eb32c0f5598d0f6974b3529babc"
       }
     }
