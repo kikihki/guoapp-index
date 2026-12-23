@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "modules": [
+    {
+      "id": "hongguo",
+      "name": "红果",
+      "version": "1.0.12",
+      "description": "短剧 · 漫剧 · AI 剧 · 听书",
+      "api": 1,
+      "adult": false,
+      "repo": "kikihki/module-hongguo",
+      "tag": "v1.0.12",
+      "sha256": {
+        "manifest.json": "3e6107f5700e7c02fa503a85752bf4fb588447074acdc06660b23ce9902e02da",
+        "main.js": "c698968b5095825a03338726029ad29c6beba1fbc526e417c56e4f561b95af5a"
+      }
+    },
+    {
+      "id": "guazi",
+      "name": "瓜子影视",
+      "version": "1.3.0",
+      "description": "电影 · 电视剧 · 综艺 · 动漫 · 短剧",
+      "api": 1,
+      "adult": false,
+      "repo": "kikihki/module-guazi",
+      "tag": "v1.3.0",
+      "sha256": {
+        "manifest.json": "3a20bb2f42c1dc28f6433218fe6fdc04c577f009f77cb3d1cecc2336259dfa36",
+        "main.js": "79d76e993fc1c816ae748b1ac01d7a414c037ba8678b97610f2494d518ad4a54"
+      }
+    },
+    {
+      "id": "vidhub",
+      "name": "VidHub影视",
+      "version": "1.0.5",
+      "description": "电影 · 电视剧 · 综艺 · 动漫 · 短剧 · 纪录片",
+      "api": 1,
+      "adult": false,
+      "repo": "kikihki/module-vidhub",
+      "tag": "v1.0.5",
+      "sha256": {
+        "manifest.json": "947e0775bd11d7bd9d99df63b7ec3dd7a9bf24426d92b9c29e6b8d2cf3b1d592",
+        "main.js": "ce7ba7c063533a9d467e2e752e998f1d188e4eb32c0f5598d0f6974b3529babc"
+      }
+    }
+  ]
+}
